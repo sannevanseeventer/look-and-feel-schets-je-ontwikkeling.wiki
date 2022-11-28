@@ -49,6 +49,7 @@ Mijn tweede idee was een octopus, omdat octopussen fascinerende beesten zijn. De
 
 <h2> Idee 3: Paaldans </h2>
 <br>
+
 ![pol](https://user-images.githubusercontent.com/112857444/204295550-7051ebdc-561b-40db-8858-711fd1b2684c.jpg)
 
 <br>
