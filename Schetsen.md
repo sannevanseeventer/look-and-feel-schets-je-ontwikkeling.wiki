@@ -25,12 +25,18 @@ Hierna heb ik 3 ideeën bedacht en geschetst:
 
 <br>
 
+<h2> Idee 1: bakkerij </h2>
+<br>
+
 ![bak](https://user-images.githubusercontent.com/112857444/204295542-b7093c06-4c23-44d3-b72f-eb5ad6b8cb2e.jpg)
 
 <br>
 
 Mijn eerste idee was een productiebakkerij, omdat ik zelf in een bakkerij werk. Ik wilde laten zien wat er allemaal fout kan gaan in een bakkerij, maar ik merkte al gauw dat ik het erg lastig vond om te tekenen. Ik ben dus verdergegaan naar idee 2. 
 
+<br>
+
+<h2> Idee 2: octopus </h2>
 <br>
 
 ![octo](https://user-images.githubusercontent.com/112857444/204295548-2286d185-bd02-4a30-8b05-fe021d2ab8a7.jpg)
@@ -41,6 +47,8 @@ Mijn tweede idee was een octopus, omdat octopussen fascinerende beesten zijn. De
 
 <br>
 
+<h2> Idee 3: Paaldans </h2>
+<br>
 ![pol](https://user-images.githubusercontent.com/112857444/204295550-7051ebdc-561b-40db-8858-711fd1b2684c.jpg)
 
 <br>
